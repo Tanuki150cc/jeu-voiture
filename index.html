@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu F1 Retro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>F1 Retro Racer</h1>
+        <div id="score">Score : <span id="score-val">0</span></div>
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div id="controls">Utilisez les touches <b>Flèche Gauche</b> et <b>Flèche Droite</b> pour piloter.</div>
+        <button id="restartBtn" style="display: none;" onclick="restartGame()">Rejouer</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

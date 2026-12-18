@@ -1,0 +1,13 @@
+{
+  "gameName": "F1 Retro Racer",
+  "version": "1.0",
+  "cars": [
+    { "id": "ferrari", "name": "Scuderia", "color": "#ff1801", "speed": 6 },
+    { "id": "mclaren", "name": "Papaya", "color": "#ff8700", "speed": 6.5 }
+  ],
+  "track": {
+    "width": 400,
+    "height": 600,
+    "roadColor": "#333333"
+  }
+}
