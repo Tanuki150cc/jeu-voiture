@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Model S",
+    "brand": "Tesla",
+    "image": "https://example.com/models.jpg",
+    "price": "89 990 €"
+  },
+  {
+    "id": "2",
+    "name": "Taycan",
+    "brand": "Porsche",
+    "image": "https://example.com/taycan.jpg",
+    "price": "95 000 €"
+  }
+]
